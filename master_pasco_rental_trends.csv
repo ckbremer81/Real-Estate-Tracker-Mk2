@@ -1405,3 +1405,36 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "36362 Flats St, Zephyrhills, FL 33541",Zephyrhills,33541,2250,Single Family,4,2.0,1817,2023.0,28.250636,-82.215142,2026-11-26
 "38487 County Rd, 54 # 7, Zephyrhills, FL 33542",Zephyrhills,33542,800,Single Family,0,1.0,400,,28.252249,-82.180626,2026-11-25
 "35102 Long Island Ct, Zephyrhills, FL 33541",Zephyrhills,33541,2445,Single Family,4,2.0,2004,,28.252436,-82.235785,2026-11-23
+"24146 Cross Ln, Land O Lakes, FL 34639",Land O Lakes,34639,2110,Single Family,3,2.0,1608,,28.188647,-82.416422,2026-12-01
+"7042 Moss Ledge Run, Land O Lakes, FL 34637",Land O Lakes,34637,2230,Single Family,3,2.0,2091,,28.260023,-82.455356,2026-12-01
+"4786 Ballantrae Blvd, Land O Lakes, FL 34638",Land O Lakes,34638,2725,Single Family,3,2.0,2101,2020.0,28.223013,-82.522079,2026-11-30
+"9519 Simeon Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2180,Single Family,3,2.0,1876,,28.296224,-82.504723,2026-11-30
+"17529 Glenapp Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2390,Single Family,3,2.5,2262,,28.206223,-82.525706,2026-11-30
+"8806 Handel Loop, Land O Lakes, FL 34637",Land O Lakes,34637,2680,Single Family,4,3.0,2488,,28.28564,-82.475391,2026-11-23
+"20356 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2662,Single Family,4,2.5,1977,2022.0,28.214069,-82.47997,2026-11-25
+"22407 Bellini Cir, Land O Lakes, FL 34639",Land O Lakes,34639,2897,Single Family,4,3.0,2245,2022.0,28.215575,-82.444074,2026-11-25
+"3418 Tarbolton Way, Land O Lakes, FL 34638",Land O Lakes,34638,2499,Single Family,3,3.0,2478,,28.207371,-82.524473,2026-11-30
+"25135 Hyde Park Blvd, Land O Lakes, FL 34639",Land O Lakes,34639,2025,Single Family,3,2.0,1409,,28.202117,-82.400188,2026-11-30
+"24726 Ravello St, Land O Lakes, FL 34639",Land O Lakes,34639,2755,Single Family,4,2.5,2142,,28.203083,-82.407081,2026-11-30
+"2341 Tioga Dr, Land O Lakes, FL 34639",Land O Lakes,34639,2100,Single Family,3,2.0,1952,,28.191239,-82.416722,2026-11-30
+"23200 Whitney Pl, Land O Lakes, FL 34639",Land O Lakes,34639,1830,Single Family,3,2.0,1470,,28.228141,-82.43231,2026-11-30
+"4012 Constantine Loop, Wesley Chapel, FL 33543",Wesley Chapel,33543,1890,Single Family,4,2.0,2204,,28.215549,-82.276081,2026-12-01
+"6432 Tabogi Trl, Wesley Chapel, FL 33545",Wesley Chapel,33545,1890,Single Family,3,2.0,1211,,28.250469,-82.314554,2026-12-01
+"30849 Temple Stand Ave, Wesley Chapel, FL 33543",Wesley Chapel,33543,2850,Single Family,5,4.0,3531,2006.0,28.232775,-82.305589,2026-12-01
+"4912 Cactus Needle Ln, Wesley Chapel, FL 33544",Wesley Chapel,33544,1795,Townhouse,3,2.5,1534,,28.228552,-82.361471,2026-11-30
+"6631 Bluff Meadow Ct, Wesley Chapel, FL 33545",Wesley Chapel,33545,2550,Single Family,4,2.0,2034,,28.254258,-82.247293,2026-11-14
+"6241 Perdita Ct, Wesley Chapel, FL 33545",Wesley Chapel,33545,1875,Single Family,3,2.0,1324,,28.247893,-82.312002,2026-11-30
+"7907 Outerbridge St, Wesley Chapel, FL 33545",Wesley Chapel,33545,2445,Single Family,4,3.5,2559,,28.272219,-82.3141,2026-11-30
+"1228 Throckmorton Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,1900,Townhouse,2,3.0,0,,28.17544,-82.3153,2026-11-25
+"28546 Tall Grass Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,1880,Single Family,3,2.0,1626,,28.171462,-82.343946,2026-11-26
+"29542 Cedar Waxwing Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,2402,Single Family,3,2.0,1588,2022.0,28.256035,-82.325482,2026-11-25
+"7246 Riverbank Dr, New Port Richey, FL 34655",New Port Richey,34655,1495,Single Family,2,1.0,898,,28.214854,-82.694232,2026-12-01
+"7028 Arbor View Ln, New Port Richey, FL 34653",New Port Richey,34653,1830,Single Family,2,2.0,1235,,28.270725,-82.697906,2026-11-25
+"3504 Heron Island Dr, New Port Richey, FL 34655",New Port Richey,34655,2552,Single Family,3,2.5,2315,2006.0,28.208455,-82.675992,2026-11-25
+"11706 Leda Ln, New Port Richey, FL 34654",New Port Richey,34654,2207,Single Family,3,2.0,1619,2003.0,28.270779,-82.621486,2026-11-25
+"3083 Kresterbrooke Ln, Zephyrhills, FL 33540",Zephyrhills,33540,2625,Single Family,5,2.5,2892,,28.202478,-82.163211,2026-12-01
+"28537 Seashell Ct, Zephyrhills, FL 33545",Zephyrhills,33545,1790,Single Family,4,2.0,1424,,28.246143,-82.343766,2026-12-01
+"28611 Seashell Ct, Zephyrhills, FL 33545",Zephyrhills,33545,1740,Single Family,3,2.0,1321,,28.246141,-82.342859,2026-12-01
+"28548 Seashell Ct, Zephyrhills, FL 33545",Zephyrhills,33545,1890,Single Family,4,2.0,1395,,28.245757,-82.34332,2026-12-01
+"38733 Alston Ave, Zephyrhills, FL 33542",Zephyrhills,33542,1100,Single Family,2,1.0,750,,28.222826,-82.175579,2026-12-01
+"35788 Jenny Lynne Cir, Zephyrhills, FL 33541",Zephyrhills,33541,2299,Single Family,4,2.0,1828,2017.0,28.234699,-82.225382,2026-11-30
