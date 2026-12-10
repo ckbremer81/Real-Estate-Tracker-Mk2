@@ -1528,3 +1528,38 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "38430 12th Ave, Zephyrhills, FL 33542",Zephyrhills,33542,1100,Single Family,1,1.0,600,,28.241581,-82.18035,2026-12-04
 "37963 Dusty Saddle Ln, Zephyrhills, FL 33541",Zephyrhills,33541,2747,Single Family,5,3.0,2377,2024.0,28.282351,-82.190323,2026-12-07
 "35788 Jenny Lynne Cir, Zephyrhills, FL 33541",Zephyrhills,33541,2240,Single Family,4,2.0,1828,2017.0,28.234699,-82.225382,2026-12-04
+"25135 Hyde Park Blvd, Land O Lakes, FL 34639",Land O Lakes,34639,2000,Single Family,3,2.0,1409,,28.202117,-82.400188,2026-12-10
+"24726 Ravello St, Land O Lakes, FL 34639",Land O Lakes,34639,2620,Single Family,4,2.5,2142,,28.203083,-82.407081,2026-12-09
+"4553 Marchmont Blvd, Land O Lakes, FL 34638",Land O Lakes,34638,2412,Single Family,4,2.0,2060,2005.0,28.224078,-82.495302,2026-12-09
+"2338 Rothenfeld Ct, Land O Lakes, FL 34639",Land O Lakes,34639,1970,Single Family,3,2.0,1318,,28.191182,-82.415344,2026-12-09
+"19053 Tilobe Loop, Land O Lakes, FL 34638",Land O Lakes,34638,2857,Single Family,5,3.0,2250,2006.0,28.296666,-82.499428,2026-12-09
+"17784 Moon Rise Pass, Land O Lakes, FL 34638",Land O Lakes,34638,3100,Single Family,4,3.0,2203,,28.224968,-82.521859,2026-12-10
+"21027 Monza Loop, Land O Lakes, FL 34638",Land O Lakes,34638,2550,Single Family,4,3.0,2203,,28.255944,-82.478927,2026-12-09
+"19608 Timberbluff Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2399,Single Family,5,3.0,2657,,28.290322,-82.499082,2026-12-09
+"6115 Wesley Brook Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,2440,Single Family,4,2.0,2066,,28.245941,-82.340426,2026-12-10
+"33746 Honeywood Ave, Wesley Chapel, FL 33545",Wesley Chapel,33545,2075,Single Family,3,2.0,2112,,28.219796,-82.257663,2026-12-10
+"3332 Chapel Creek Cir, Wesley Chapel, FL 33544",Wesley Chapel,33544,2350,Condo,3,2.0,1760,,28.204874,-82.36598,2026-12-09
+"4947 Whistling Pines Ct, Wesley Chapel, FL 33545",Wesley Chapel,33545,2020,Single Family,3,2.0,1501,,28.229576,-82.280941,2026-12-09
+"29247 Crossland Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2365,Single Family,3,2.0,1654,,28.172436,-82.332406,2026-12-09
+"4517 Mapletree Loop, Wesley Chapel, FL 33544",Wesley Chapel,33544,2145,Single Family,3,2.0,1610,,28.224489,-82.366622,2026-12-07
+"33232 Azalea Ridge Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,4500,Single Family,4,4.0,3274,2014.0,28.259197,-82.267236,2026-11-29
+"8468 Lofty Timber Way, Wesley Chapel, FL 33545",Wesley Chapel,33545,1885,Single Family,3,2.5,1464,,28.280556,-82.300306,2026-12-08
+"33939 Ackee Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2847,Single Family,5,3.0,2525,2022.0,28.205449,-82.255343,2026-11-25
+"3827 Trophy Blvd, New Port Richey, FL 34655",New Port Richey,34655,1975,Single Family,2,2.0,1008,,28.214636,-82.657017,2026-12-10
+"5403 Tangerine Dr, New Port Richey, FL 34652",New Port Richey,34652,1400,Single Family,2,1.0,962,1960.0,28.232283,-82.725146,2026-12-10
+"6610 Limerick Ave, New Port Richey, FL 34653",New Port Richey,34653,850,Single Family,2,1.0,672,1995.0,28.266997,-82.705436,2026-12-10
+"8471 Druid Oaks Ln, New Port Richey, FL 34655",New Port Richey,34655,1799,Single Family,2,2.5,1541,,28.200888,-82.674791,2026-12-08
+"7811 Foxwood Dr, New Port Richey, FL 34653",New Port Richey,34653,1600,Single Family,2,1.0,1030,1980.0,28.269529,-82.685634,2026-12-09
+"7648 Prospect Hill Cir, New Port Richey, FL 34654",New Port Richey,34654,2297,Single Family,4,2.0,1494,2006.0,28.270721,-82.630916,2026-12-09
+"9614 Patrician Dr, New Port Richey, FL 34655",New Port Richey,34655,2562,Single Family,3,2.0,2172,2006.0,28.219249,-82.655795,2026-12-09
+"3510 Berkshire St, New Port Richey, FL 34652",New Port Richey,34652,1615,Single Family,2,1.0,1004,,28.210129,-82.734027,2026-12-09
+"7331 Skyview Ave, New Port Richey, FL 34653",New Port Richey,34653,2045,Single Family,3,2.0,1747,,28.26394,-82.70148,2026-12-07
+"8233 Crescent Moon Dr, New Port Richey, FL 34655",New Port Richey,34655,2480,Single Family,5,2.5,2213,,28.212227,-82.678358,2026-12-07
+"4705 Whitetail Ln, New Port Richey, FL 34653",New Port Richey,34653,2340,Single Family,3,2.0,1850,,28.227373,-82.677466,2026-12-07
+"6841 Forest Ave, New Port Richey, FL 34653",New Port Richey,34653,1145,Single Family,2,1.0,750,,28.257242,-82.713661,2026-12-09
+"5304 16th St, Zephyrhills, FL 33542",Zephyrhills,33542,1895,Single Family,4,1.0,1050,,28.23462,-82.17556,2026-12-10
+"38939 C Ave, Zephyrhills, FL 33542",Zephyrhills,33542,1025,Single Family,1,1.0,520,1982.0,28.226708,-82.172187,2026-12-10
+"5747 11th St, Zephyrhills, FL 33542",Zephyrhills,33542,1295,Single Family,1,1.0,550,,28.241312,-82.180446,2026-12-10
+"38327 Palm Grove Dr, Zephyrhills, FL 33542",Zephyrhills,33542,1550,Single Family,2,1.0,1510,,28.218049,-82.182407,2026-12-09
+"37549 Daliha Ter, Zephyrhills, FL 33542",Zephyrhills,33542,1550,Townhouse,2,2.5,1561,,28.249884,-82.194989,2026-12-09
+"4735 19th St, Zephyrhills, FL 33542",Zephyrhills,33542,1850,Single Family,2,2.0,803,,28.226706,-82.172886,2026-12-09
