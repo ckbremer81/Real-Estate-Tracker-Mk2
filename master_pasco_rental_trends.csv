@@ -1563,3 +1563,33 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "38327 Palm Grove Dr, Zephyrhills, FL 33542",Zephyrhills,33542,1550,Single Family,2,1.0,1510,,28.218049,-82.182407,2026-12-09
 "37549 Daliha Ter, Zephyrhills, FL 33542",Zephyrhills,33542,1550,Townhouse,2,2.5,1561,,28.249884,-82.194989,2026-12-09
 "4735 19th St, Zephyrhills, FL 33542",Zephyrhills,33542,1850,Single Family,2,2.0,803,,28.226706,-82.172886,2026-12-09
+"24726 Ravello St, Land O Lakes, FL 34639",Land O Lakes,34639,2640,Single Family,4,2.5,2142,,28.203083,-82.407081,2026-12-13
+"22318 Blazing Star Run, Land O Lakes, FL 34637",Land O Lakes,34637,2700,Single Family,5,2.5,2215,,28.281204,-82.44721,2026-12-09
+"22407 Bellini Cir, Land O Lakes, FL 34639",Land O Lakes,34639,2907,Single Family,4,3.0,2245,2022.0,28.215575,-82.444074,2026-12-11
+"4526 Beaumaris Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2937,Single Family,4,2.0,2444,2006.0,28.223685,-82.495044,2026-12-12
+"17784 Moon Rise Pass, Land O Lakes, FL 34638",Land O Lakes,34638,3050,Single Family,4,3.0,2203,,28.224968,-82.521859,2026-12-10
+"4816 Woodmere Rd, Land O Lakes, FL 34639",Land O Lakes,34639,2040,Single Family,3,2.0,1598,,28.226733,-82.387663,2026-12-09
+"9141 Lantern Oak Way, Land O Lakes, FL 34638",Land O Lakes,34638,2250,Single Family,3,2.5,1719,,28.291004,-82.497279,2026-12-12
+"5336 Nutcracker Cir, Land O Lakes, FL 34639",Land O Lakes,34639,2135,Single Family,3,2.0,1392,,28.234985,-82.420399,2026-12-12
+"2338 Rothenfeld Ct, Land O Lakes, FL 34639",Land O Lakes,34639,2000,Single Family,3,2.0,1318,,28.191182,-82.415344,2026-12-12
+"27504 Zuma Ct, Wesley Chapel, FL 33544",Wesley Chapel,33544,3295,Single Family,4,3.0,3017,,28.176565,-82.361853,2026-12-13
+"1220 Charlesworth Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,1890,Single Family,3,3.0,1559,,28.174662,-82.318476,2026-12-09
+"1049 Blackwater Dr, # 1, Wesley Chapel, FL 33543",Wesley Chapel,33543,2500,Townhouse,3,3.0,1832,,28.172562,-82.316612,2026-12-13
+"7603 Pool Compass Loop, Wesley Chapel, FL 33545",Wesley Chapel,33545,2649,Single Family,4,3.0,2172,2020.0,28.266412,-82.292367,2026-12-12
+"31038 Harper Branch Pl, Wesley Chapel, FL 33543",Wesley Chapel,33543,3215,Single Family,6,4.0,3531,,28.230494,-82.302597,2026-12-11
+"5133 Prairie View Way, Wesley Chapel, FL 33545",Wesley Chapel,33545,2017,Single Family,3,2.0,1272,2003.0,28.232132,-82.283652,2026-12-11
+"32125 Cypress Valley Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,2382,Single Family,4,2.0,1719,2006.0,28.232257,-82.28469,2026-12-08
+"30800 Midtown Ct, Wesley Chapel, FL 33545",Wesley Chapel,33545,1995,Single Family,3,2.0,1425,2003.0,28.250654,-82.306928,2026-12-10
+"30450 Birdhouse Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,2240,Single Family,4,2.5,1944,,28.247103,-82.311991,2026-12-09
+"8004 Lansing Dr, New Port Richey, FL 34654",New Port Richey,34654,2075,Single Family,3,2.0,1489,,28.273309,-82.635264,2026-12-13
+"4705 Whitetail Ln, New Port Richey, FL 34653",New Port Richey,34653,2285,Single Family,3,2.0,1850,,28.227373,-82.677466,2026-12-13
+"4261 Richmere Dr, New Port Richey, FL 34652",New Port Richey,34652,1200,Condo,2,1.0,959,,28.221282,-82.744532,2026-12-12
+"11706 Leda Ln, New Port Richey, FL 34654",New Port Richey,34654,2187,Single Family,3,2.0,1619,2003.0,28.270779,-82.621486,2026-12-09
+"4711 Mayflower Dr, New Port Richey, FL 34652",New Port Richey,34652,2160,Single Family,2,2.0,1458,,28.227526,-82.722052,2026-12-12
+"3504 Heron Island Dr, New Port Richey, FL 34655",New Port Richey,34655,2537,Single Family,3,2.5,2315,2006.0,28.208455,-82.675992,2026-12-09
+"9308 Beaufort Ct, New Port Richey, FL 34654",New Port Richey,34654,2430,Single Family,4,2.0,1938,,28.292635,-82.618776,2026-12-12
+"28651 Seashell Ct, Zephyrhills, FL 33545",Zephyrhills,33545,1880,Single Family,3,2.0,1154,,28.246138,-82.341725,2026-12-12
+"38947 Harlow Rose Dr, Zephyrhills, FL 33540",Zephyrhills,33540,2610,Single Family,4,2.0,1840,,28.204071,-82.173464,2026-12-12
+"34627 Smart Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2235,Single Family,3,2.0,2023,,28.236331,-82.243846,2026-12-12
+"38933 C Ave, Zephyrhills, FL 33542",Zephyrhills,33542,1025,Single Family,1,1.0,520,,28.226597,-82.172403,2026-12-10
+"5426 Passing Pine Ln, Zephyrhills, FL 33541",Zephyrhills,33541,3060,Single Family,3,2.0,1709,,28.234789,-82.243855,2026-12-12
