@@ -1618,3 +1618,37 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "6167 Pina Colada St, Zephyrhills, FL 33542",Zephyrhills,33542,1987,Townhouse,3,2.5,1386,,28.246896,-82.186063,2026-12-10
 "5316 Braddock Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2210,Single Family,4,2.0,2089,,28.232672,-82.243699,2026-12-14
 "5905 Montford Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2685,Single Family,4,3.0,2486,,28.242632,-82.240964,2026-12-14
+"24726 Ravello St, Land O Lakes, FL 34639",Land O Lakes,34639,2600,Single Family,4,2.5,2142,,28.203083,-82.407081,2026-12-17
+"19053 Tilobe Loop, Land O Lakes, FL 34638",Land O Lakes,34638,2802,Single Family,5,3.0,2250,2006.0,28.296666,-82.499428,2026-12-16
+"22141 Breaker Point Ln, Land O Lakes, FL 34639",Land O Lakes,34639,1790,Single Family,3,2.0,1262,,28.219878,-82.449581,2023-10-02
+"18772 Grand Live Oak Blvd, Unit A21, Land O Lakes, FL 34637",Land O Lakes,34637,1525,Apartment,1,1.0,669,2025.0,28.31197583,-82.50477775,2025-10-07
+"6105 Land O Lakes Blvd, # 14A, Land O Lakes, FL 34638",Land O Lakes,34638,1099,Single Family,1,1.0,0,,28.245951,-82.462021,2025-11-19
+"20191 Sabal Palm Ct, Unit A1, Land O Lakes, FL 34638",Land O Lakes,34638,1598,Apartment,1,1.0,674,2024.0,28.270866,-82.482162,2025-08-26
+"20411 Lace Cascade Rd, Land O Lakes, FL 34637",Land O Lakes,34637,5400,Single Family,5,3.5,4359,2007.0,28.283565,-82.478445,2025-07-31
+"18772 Grand Live Oak Blvd, Unit C3, Land O Lakes, FL 34637",Land O Lakes,34637,1975,Apartment,3,2.0,1303,2025.0,28.311932,-82.504501,2025-10-07
+"27151 St Andrews Ave, Wesley Chapel, FL 33544",Wesley Chapel,33544,2627,Single Family,3,2.5,1685,2024.0,28.248392,-82.365766,2026-12-16
+"29247 Crossland Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2395,Single Family,3,2.0,1654,,28.172436,-82.332406,2026-12-12
+"6416 Saddletree Dr, Wesley Chapel, FL 33544",Wesley Chapel,33544,2400,Single Family,5,2.0,0,,28.250595,-82.371141,2026-12-17
+"29551 Birds Eye Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,1970,Single Family,3,2.0,1600,1998.0,28.175781,-82.327791,2026-12-16
+"1309 Horsemint Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2400,Single Family,3,2.0,1703,1998.0,28.175943,-82.33203,2026-12-16
+"30615 Double Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,1830,Single Family,3,2.0,1303,,28.243391,-82.309875,2026-12-17
+"27212 St Andrews Ave, Wesley Chapel, FL 33544",Wesley Chapel,33544,2797,Single Family,4,2.5,1977,2024.0,28.247345,-82.365983,2026-12-16
+"28423 Meadowrush Way, Wesley Chapel, FL 33543",Wesley Chapel,33543,1980,Single Family,3,2.0,1492,,28.173441,-82.346334,2026-12-16
+"6301 Emerald Hills Way, Wesley Chapel, FL 33544",Wesley Chapel,33544,3327,Single Family,5,3.0,2525,2023.0,28.248193,-82.363096,2026-12-16
+"6229 Chapel Pines Blvd, Wesley Chapel, FL 33545",Wesley Chapel,33545,1980,Single Family,3,2.0,1440,,28.247877,-82.307031,2026-12-14
+"6432 Tabogi Trl, Wesley Chapel, FL 33545",Wesley Chapel,33545,1880,Single Family,3,2.0,1211,,28.250469,-82.314554,2026-12-12
+"7927 Hathaway Dr, New Port Richey, FL 34654",New Port Richey,34654,2020,Single Family,3,2.0,1248,,28.2725,-82.637037,2026-12-15
+"9614 Patrician Dr, New Port Richey, FL 34655",New Port Richey,34655,2507,Single Family,3,2.0,2172,2006.0,28.219249,-82.655795,2026-12-16
+"6841 Forest Ave, New Port Richey, FL 34653",New Port Richey,34653,1095,Single Family,2,1.0,750,,28.257242,-82.713661,2026-12-16
+"4132 Foxboro Dr, New Port Richey, FL 34653",New Port Richey,34653,1850,Single Family,3,2.0,1823,,28.219656,-82.685271,2026-12-16
+"11923 Colony Lakes Blvd, New Port Richey, FL 34654",New Port Richey,34654,2385,Single Family,4,2.0,1968,,28.330744,-82.615301,2026-12-14
+"7945 Harbor Bridge Blvd, New Port Richey, FL 34654",New Port Richey,34654,3015,Single Family,5,4.0,2742,,28.272996,-82.630944,2026-12-14
+"36162 Obsidian Ln, Zephyrhills, FL 33541",Zephyrhills,33541,2100,Single Family,3,3.0,1760,2026.0,28.205379,-82.219666,2026-12-17
+"1312 Denman Ct, Zephyrhills, FL 33543",Zephyrhills,33543,1950,Townhouse,3,1.0,1460,,28.176058,-82.316642,2026-12-16
+"5747 11th St, Zephyrhills, FL 33542",Zephyrhills,33542,1150,Single Family,1,1.0,550,,28.241312,-82.180446,2026-12-17
+"6215 Merrifield Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2055,Single Family,3,2.0,1756,,28.247671,-82.238474,2026-12-17
+"1517 Firewheel Dr, Zephyrhills, FL 33543",Zephyrhills,33543,2380,Single Family,4,3.0,1764,,28.179032,-82.330524,2026-12-16
+"37963 Dusty Saddle Ln, Zephyrhills, FL 33541",Zephyrhills,33541,2772,Single Family,5,3.0,2377,2024.0,28.282351,-82.190323,2026-12-15
+"37655 Dusty Saddle Ln, Zephyrhills, FL 33541",Zephyrhills,33541,2497,Single Family,4,2.5,1977,2026.0,28.282924,-82.193804,2026-12-15
+"37827 Rattlesnake Trl, Zephyrhills, FL 33541",Zephyrhills,33541,2452,Single Family,4,2.5,1977,2026.0,28.283066,-82.190729,2026-12-15
+"3083 Kresterbrooke Ln, Zephyrhills, FL 33540",Zephyrhills,33540,2450,Single Family,5,2.5,2892,,28.202478,-82.163211,2026-12-17
