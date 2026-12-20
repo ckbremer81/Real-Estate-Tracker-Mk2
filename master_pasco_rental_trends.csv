@@ -1652,3 +1652,39 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "37655 Dusty Saddle Ln, Zephyrhills, FL 33541",Zephyrhills,33541,2497,Single Family,4,2.5,1977,2026.0,28.282924,-82.193804,2026-12-15
 "37827 Rattlesnake Trl, Zephyrhills, FL 33541",Zephyrhills,33541,2452,Single Family,4,2.5,1977,2026.0,28.283066,-82.190729,2026-12-15
 "3083 Kresterbrooke Ln, Zephyrhills, FL 33540",Zephyrhills,33540,2450,Single Family,5,2.5,2892,,28.202478,-82.163211,2026-12-17
+"17529 Glenapp Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2270,Single Family,3,2.5,2262,,28.206223,-82.525706,2026-12-19
+"10632 Burning Bush Ter, Land O Lakes, FL 34638",Land O Lakes,34638,2695,Single Family,4,2.5,2701,,28.312406,-82.559356,2026-12-20
+"20371 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2832,Single Family,4,2.5,2449,2022.0,28.214582,-82.480027,2026-12-17
+"20356 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2622,Single Family,4,2.5,1977,2022.0,28.214069,-82.47997,2026-12-17
+"20478 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2862,Single Family,4,2.5,2449,2023.0,28.213771,-82.478616,2026-12-17
+"25928 Crippen Dr, Land O Lakes, FL 34639",Land O Lakes,34639,1995,Single Family,3,2.0,1500,,28.22305,-82.386973,2026-12-19
+"20243 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2902,Single Family,4,2.5,2449,2022.0,28.212611,-82.480431,2026-12-17
+"9243 Wellstone Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2215,Single Family,3,2.5,1536,,28.292035,-82.498791,2026-12-19
+"20300 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2587,Single Family,3,2.0,1700,2022.0,28.213711,-82.48038,2026-12-17
+"20585 Calla Lily Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2822,Single Family,4,2.5,2297,2023.0,28.212707,-82.47734,2026-12-17
+"4802 Woodmere Rd, Land O Lakes, FL 34639",Land O Lakes,34639,2330,Single Family,3,2.5,1791,,28.226405,-82.387689,2026-12-15
+"31038 Harper Branch Pl, Wesley Chapel, FL 33543",Wesley Chapel,33543,3135,Single Family,6,4.0,3531,,28.230494,-82.302597,2026-12-18
+"33872 Night Lily Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2487,Single Family,4,2.5,1977,2023.0,28.203637,-82.256529,2026-12-18
+"33901 Ackee Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2702,Single Family,4,2.5,2449,2022.0,28.205445,-82.255902,2026-12-18
+"33939 Ackee Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2807,Single Family,5,3.0,2525,2022.0,28.205449,-82.255343,2026-12-18
+"3252 Bridge Haven Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2642,Single Family,4,2.5,2297,2022.0,28.204346,-82.254387,2026-12-18
+"6425 Pine Top Way, Wesley Chapel, FL 33545",Wesley Chapel,33545,2185,Single Family,3,2.0,1690,,28.250369,-82.30507,2026-12-12
+"29542 Cedar Waxwing Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,2347,Single Family,3,2.0,1588,2022.0,28.256035,-82.325482,2026-12-18
+"30638 Iverson Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2450,Single Family,4,2.0,1685,,28.175705,-82.309299,2026-12-12
+"33893 Thyme Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2327,Single Family,3,2.0,1700,2023.0,28.202676,-82.256134,2026-12-18
+"33817 Widman Way, Wesley Chapel, FL 33543",Wesley Chapel,33543,2312,Single Family,3,2.0,1700,2023.0,28.201925,-82.257236,2026-12-18
+"31027 Stone Arch Ave, Wesley Chapel, FL 33545",Wesley Chapel,33545,2645,Single Family,4,2.5,2364,,28.265691,-82.302943,2026-12-17
+"26917 Affirmed Dr, Wesley Chapel, FL 33544",Wesley Chapel,33544,2395,Single Family,4,2.0,1956,,28.240135,-82.371014,2026-12-17
+"4012 Constantine Loop, Wesley Chapel, FL 33543",Wesley Chapel,33543,2430,Single Family,4,2.0,2204,,28.215549,-82.276081,2026-12-18
+"8502 Houndstooth Enclave Dr, New Port Richey, FL 34655",New Port Richey,34655,1799,Single Family,2,2.5,1541,,28.201196,-82.674304,2026-12-18
+"4539 Blanche St, New Port Richey, FL 34652",New Port Richey,34652,1495,Single Family,2,1.0,980,,28.225365,-82.725046,2026-12-18
+"11646 Castine St, New Port Richey, FL 34654",New Port Richey,34654,1950,Single Family,3,3.0,1760,2020.0,28.280332,-82.62191,2026-11-25
+"5305 Devries Dr, New Port Richey, FL 34652",New Port Richey,34652,2075,Single Family,2,2.0,1345,,28.218187,-82.726744,2026-12-13
+"11706 Leda Ln, New Port Richey, FL 34654",New Port Richey,34654,2142,Single Family,3,2.0,1619,2003.0,28.270779,-82.621486,2026-12-16
+"3619 Hendrix St, New Port Richey, FL 34652",New Port Richey,34652,1495,Single Family,2,1.5,1004,,28.211784,-82.733766,2026-12-17
+"3504 Heron Island Dr, New Port Richey, FL 34655",New Port Richey,34655,2462,Single Family,3,2.5,2315,2006.0,28.208455,-82.675992,2026-12-16
+"3092 Hover Hall Ln, New Port Richey, FL 34655",New Port Richey,34655,2275,Single Family,3,2.5,2319,,28.203703,-82.677075,2026-12-18
+"5426 Passing Pine Ln, Zephyrhills, FL 33541",Zephyrhills,33541,1975,Single Family,3,2.0,1709,,28.234789,-82.243855,2026-12-17
+"4922 4th St, Zephyrhills, FL 33542",Zephyrhills,33542,1500,Single Family,2,2.0,924,,28.22918,-82.183304,2026-12-17
+"3083 Kresterbrooke Ln, Zephyrhills, FL 33540",Zephyrhills,33540,2445,Single Family,5,2.5,2892,,28.202478,-82.163211,2026-12-18
+"34860 Daisy Meadow Loop, Zephyrhills, FL 33541",Zephyrhills,33541,1850,Single Family,3,3.0,1605,,28.24933,-82.234391,2026-12-20
