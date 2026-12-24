@@ -1716,3 +1716,100 @@ formattedAddress,city,zipCode,price,propertyType,bedrooms,bathrooms,squareFootag
 "6167 Pina Colada St, Zephyrhills, FL 33542",Zephyrhills,33542,1879,Townhouse,3,2.5,1386,,28.246896,-82.186063,2026-12-21
 "38475 County Rd, 54 # 1, Zephyrhills, FL 33542",Zephyrhills,33542,900,Apartment,1,1.0,0,,28.252062,-82.18074,2026-12-18
 "4850 16th St, Zephyrhills, FL 33542",Zephyrhills,33542,1995,Single Family,3,2.0,1080,,28.228515,-82.175463,2026-12-18
+"17463 Nectar Flume Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2250,Townhouse,3,2.5,1787,2023.0,28.32425,-82.52951,2026-11-30
+"21038 Voyager Blvd, Apt 8, Land O Lakes, FL 34638",Land O Lakes,34638,1200,Condo,2,1.0,800,1988.0,28.215807,-82.467478,2026-12-03
+"17998 Pleasantview Blvd, Land O Lakes, FL 34638",Land O Lakes,34638,2850,Single Family,5,2.5,2215,2026.0,28.299862,-82.519669,2026-12-06
+"6279 Shiner St, Land O Lakes, FL 34638",Land O Lakes,34638,2200,Townhouse,3,2.5,1634,2024.0,28.248095,-82.466114,2026-12-08
+"17932 Grassybend Loop, Land O Lakes, FL 34638",Land O Lakes,34638,2650,Single Family,4,2.0,1936,2026.0,28.301947,-82.52272,2026-12-06
+"19626 Shady Oak Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2175,Townhouse,2,2.5,1451,2020.0,28.200372,-82.491719,2026-12-05
+"5028 School Rd, Land O Lakes, FL 34638",Land O Lakes,34638,1950,Single Family,3,2.0,1738,1955.0,28.230636,-82.463428,2026-12-08
+"23825 Coral Ridge Ln, Land O Lakes, FL 34639",Land O Lakes,34639,2400,Single Family,3,2.0,1555,2004.0,28.201819,-82.421774,2026-12-09
+"19625 Bergenfeld Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2700,Single Family,4,3.0,2270,2003.0,28.207948,-82.490055,2026-12-08
+"2300 Tapestry Park Dr, Land O Lakes, FL 34639",Land O Lakes,34639,1475,Apartment,1,1.0,731,2019.0,28.19097,-82.40056,2024-12-18
+"3426 Broken Bow Dr, Land O Lakes, FL 34639",Land O Lakes,34639,1790,Townhouse,2,2.5,1195,2004.0,28.206703,-82.395824,2026-12-10
+"18781 Eden Gardens Rd, Land O Lakes, FL 34638",Land O Lakes,34638,2551,Townhouse,2,2.0,1106,2026.0,28.227695,-82.505653,2026-05-16
+"9719 Ashworth Pl, Land O Lakes, FL 34637",Land O Lakes,34637,2240,Townhouse,3,2.5,1601,2023.0,28.298433,-82.456294,2026-12-11
+"4343 Silver Falls Dr, Land O Lakes, FL 34639",Land O Lakes,34639,2000,Townhouse,3,2.5,1536,2004.0,28.220135,-82.388206,2026-12-16
+"22608 Eagles Watch Dr, Land O Lakes, FL 34639",Land O Lakes,34639,3795,Single Family,4,3.0,2660,2001.0,28.2032,-82.442496,2026-12-15
+"19412 Weymouth Dr, Land O Lakes, FL 34638",Land O Lakes,34638,2200,Single Family,3,2.0,1722,2003.0,28.209175,-82.494878,2026-12-16
+"17233 English Chestnut Way, Land O Lakes, FL 34638",Land O Lakes,34638,2195,Townhouse,3,2.5,1463,2026.0,28.209744,-82.531064,2026-12-15
+"8861 Gallantree Pl, Land O Lakes, FL 34637",Land O Lakes,34637,2040,Single Family,3,2.5,1601,2024.0,28.28592,-82.449344,2026-12-16
+"4412 Banjo Lake Rd, Land O Lakes, FL 34639",Land O Lakes,34639,2400,Townhouse,3,2.5,1386,2024.0,28.220363,-82.440188,2026-12-18
+"9630 Baton Rouge Ln, Land O Lakes, FL 34638",Land O Lakes,34638,2100,Single Family,3,2.0,1660,2007.0,28.297863,-82.50203,2026-12-18
+"18486 Aylesbury Ln, Land O Lakes, FL 34638",Land O Lakes,34638,2900,Single Family,4,3.0,1908,2014.0,28.209031,-82.510534,2026-12-19
+"16947 Kettle Ln, Land O Lakes, FL 34638",Land O Lakes,34638,1524,Apartment,1,1.0,692,2018.0,28.20433,-82.53664,2025-02-28
+"2211 Amble Way, Land O Lakes, FL 34639",Land O Lakes,34639,1503,Apartment,1,1.0,690,,28.187703,-82.41463,2024-04-12
+"22017 Bass Pl, Land O Lakes, FL 34639",Land O Lakes,34639,2400,Single Family,3,2.0,1608,1974.0,28.208941,-82.452077,2026-12-22
+"33306 Darley Dale Trl, Wesley Chapel, FL 33545",Wesley Chapel,33545,2490,Single Family,4,2.5,2261,2024.0,28.240672,-82.265641,2026-12-02
+"26630 Castleview Way, Wesley Chapel, FL 33544",Wesley Chapel,33544,1975,Townhouse,3,2.5,1588,2005.0,28.194307,-82.375745,2026-12-02
+"26730 Shoregrass Dr, Wesley Chapel, FL 33544",Wesley Chapel,33544,3350,Single Family,3,3.0,2498,2004.0,28.206656,-82.373199,2026-11-29
+"32589 Midsummer Night Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2300,Townhouse,3,2.5,1673,2026.0,28.192608,-82.278252,2026-11-30
+"31040 Chatterly Dr, Wesley Chapel, FL 33543",Wesley Chapel,33543,2600,Single Family,4,3.0,1810,2002.0,28.177372,-82.300563,2026-11-30
+"32575 Midsummer Night Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2300,Townhouse,3,2.5,1673,2026.0,28.192539,-82.278458,2026-11-30
+"6942 Orvicti Ct, Wesley Chapel, FL 33544",Wesley Chapel,33544,2500,Single Family,4,2.0,2014,2004.0,28.25902,-82.355242,2026-12-01
+"3747 Kalanchoe Pl, Wesley Chapel, FL 33544",Wesley Chapel,33544,3950,Single Family,4,4.0,3847,2006.0,28.211614,-82.36517,2026-12-01
+"1677 Rivulet Way, Wesley Chapel, FL 33541",Wesley Chapel,33541,2995,Single Family,4,3.5,2835,2026.0,28.181506,-82.24968,2026-12-01
+"2362 Paravane Way, Wesley Chapel, FL 33543",Wesley Chapel,33543,1850,Apartment,3,2.5,1373,2024.0,28.191298,-82.249353,2026-12-01
+"30902 Temple Stand Ave, Wesley Chapel, FL 33543",Wesley Chapel,33543,3599,Single Family,6,4.0,3538,,28.23233,-82.305277,2026-12-01
+"1073 Amber Leaf Trl, Wesley Chapel, FL 33544",Wesley Chapel,33544,2000,Townhouse,3,2.5,1525,2019.0,28.172233,-82.38206,2026-12-01
+"7153 Peregrina Loop, Wesley Chapel, FL 33545",Wesley Chapel,33545,3100,Single Family,4,3.0,2630,2013.0,28.260489,-82.277181,2026-12-03
+"6043 White Sails Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,1795,Single Family,3,2.0,1332,2003.0,28.24517,-82.341959,2026-12-04
+"9817 Rowing Dale Bnd, Wesley Chapel, FL 33545",Wesley Chapel,33545,3200,Single Family,4,2.5,2045,2024.0,28.29976,-82.287386,2026-12-03
+"10174 Shoreline View Way, Wesley Chapel, FL 33545",Wesley Chapel,33545,3250,Single Family,4,3.0,2900,2023.0,28.301719,-82.283124,2026-12-09
+"1310 Salt Clay Ct, Wesley Chapel, FL 33544",Wesley Chapel,33544,3600,Single Family,6,2.5,2850,1998.0,28.175825,-82.364537,2026-12-07
+"9814 Allendale St, Wesley Chapel, FL 33545",Wesley Chapel,33545,2200,Townhouse,3,2.5,1666,2026.0,28.299873,-82.271561,2026-12-05
+"8060 Roma Dune Dr, Wesley Chapel, FL 33545",Wesley Chapel,33545,3800,Single Family,5,4.0,3155,2018.0,28.273103,-82.295106,2026-12-04
+"9737 Allendale St, Wesley Chapel, FL 33545",Wesley Chapel,33545,2798,Single Family,6,3.0,2580,2026.0,28.298784,-82.272079,2026-12-03
+"32597 Midsummer Night Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,2300,Townhouse,3,2.5,1673,2026.0,28.192633,-82.278122,2026-12-07
+"2284 Rikkola Ln, Wesley Chapel, FL 33543",Wesley Chapel,33543,3000,Single Family,4,2.5,2045,2025.0,28.190651,-82.27758,2026-12-06
+"1590 Hubbell Rd, Wesley Chapel, FL 33543",Wesley Chapel,33543,2300,Apartment,3,3.0,1758,,28.180989,-82.271773,2026-12-03
+"1324 Fort Cobb Ter, Wesley Chapel, FL 33543",Wesley Chapel,33543,2500,Single Family,3,2.5,1894,2018.0,28.175939,-82.28232,2026-12-06
+"7677 Montague Loop, New Port Richey, FL 34655",New Port Richey,34655,1025,Single Family,1,1.0,586,1979.0,28.210821,-82.687947,2026-11-30
+"5045 Pelican Dr, New Port Richey, FL 34652",New Port Richey,34652,2350,Single Family,2,2.0,1236,1961.0,28.232625,-82.740554,2026-12-01
+"10840 Livingston Dr, New Port Richey, FL 34654",New Port Richey,34654,2140,Single Family,3,2.0,1276,1994.0,28.272646,-82.635061,2026-12-01
+"5500 Riverwalk Preserve Dr, New Port Richey, FL 34653",New Port Richey,34653,2595,Townhouse,3,2.5,1991,2019.0,28.23566497,-82.69203005,2026-12-01
+"4930 Uranus Ave, New Port Richey, FL 34652",New Port Richey,34652,1650,Single Family,3,1.0,1023,1965.0,28.215411,-82.732561,2026-12-01
+"10780 Fanning Springs Ln, New Port Richey, FL 34655",New Port Richey,34655,2500,Townhouse,3,2.5,1510,2026.0,28.213963,-82.637054,2026-12-01
+"12011 Wanda Ave, New Port Richey, FL 34654",New Port Richey,34654,900,Condo,1,1.0,0,,28.291492,-82.616412,2026-12-01
+"12203 Colony Lakes Blvd, New Port Richey, FL 34654",New Port Richey,34654,3100,Single Family,4,2.5,2858,2006.0,28.333872,-82.617757,2026-12-02
+"3443 Martell St, New Port Richey, FL 34655",New Port Richey,34655,1695,Single Family,3,2.0,1293,1979.0,28.209435,-82.687027,2026-12-03
+"6332 Grand Blvd, New Port Richey, FL 34652",New Port Richey,34652,1700,Apartment,1,1.0,667,,28.250778,-82.719421,2026-09-11
+"3607 Latimer St, New Port Richey, FL 34652",New Port Richey,34652,1900,Single Family,3,1.0,980,1964.0,28.211382,-82.737831,2026-12-04
+"3737 Copperspring Blvd, New Port Richey, FL 34653",New Port Richey,34653,7500,Single Family,5,2.5,2584,2020.0,28.212917,-82.707505,2026-12-04
+"7149 Carmel Ave, New Port Richey, FL 34655",New Port Richey,34655,2250,Single Family,4,2.0,1704,1978.0,28.213307,-82.695786,2026-12-08
+"3444 Hunting Creek Loop, New Port Richey, FL 34655",New Port Richey,34655,2690,Single Family,5,2.0,2217,2006.0,28.208129,-82.67443,2026-12-04
+"3551 Teeside Dr, New Port Richey, FL 34655",New Port Richey,34655,2500,Single Family,2,2.0,1148,1981.0,28.211175,-82.654163,2026-12-05
+"5636 Blue Harbor Dr, Unit 322, New Port Richey, FL 34653",New Port Richey,34653,1649,Manufactured,3,2.0,1460,2027.0,28.241337,-82.706169,2026-12-05
+"7907 Empire Ct, New Port Richey, FL 34654",New Port Richey,34654,3175,Single Family,3,2.0,1952,1993.0,28.272023,-82.639658,2026-12-03
+"10796 Fanning Springs Ln, New Port Richey, FL 34655",New Port Richey,34655,2350,Townhouse,2,2.5,1463,2026.0,28.213915,-82.636826,2026-12-04
+"4956 Harbor Villa Ln, Apt 103, New Port Richey, FL 34652",New Port Richey,34652,1350,Condo,1,1.0,708,1979.0,28.234612,-82.732201,2026-12-04
+"7905 Avenal Loop, New Port Richey, FL 34655",New Port Richey,34655,1495,Single Family,2,2.0,1173,1980.0,28.212523,-82.684061,2026-12-06
+"7930 Roundelay Dr, New Port Richey, FL 34654",New Port Richey,34654,2995,Single Family,4,3.0,2364,2004.0,28.271364,-82.606194,2026-12-04
+"6525 Tralee Ave, New Port Richey, FL 34653",New Port Richey,34653,1325,Manufactured,2,2.0,784,1980.0,28.266757,-82.70657,2026-12-06
+"6901-6931 Ian Ct, New Port Richey, FL 34653",New Port Richey,34653,1130,Apartment,2,2.0,900,,28.25736,-82.702339,2026-10-21
+"5567 Sea Forest Dr, Apt 223, New Port Richey, FL 34652",New Port Richey,34652,1895,Condo,2,2.0,1088,1992.0,28.240448,-82.734737,2026-12-05
+"10836 Claymont Dr, New Port Richey, FL 34654",New Port Richey,34654,1395,Single Family,2,2.0,1245,,28.270615,-82.6354,2026-12-09
+"6535 Brentwood Dr, Zephyrhills, FL 33542",Zephyrhills,33542,2000,Condo,2,2.0,1900,1996.0,28.252386,-82.205912,2026-11-30
+"36842 Yesler Dr, Zephyrhills, FL 33542",Zephyrhills,33542,2200,Single Family,4,2.0,1862,2022.0,28.255548,-82.206917,2026-12-04
+"36362 Flats St, Zephyrhills, FL 33541",Zephyrhills,33541,2275,Single Family,4,2.0,1850,2023.0,28.250636,-82.215142,2026-12-08
+"39132 County Rd, 54 Unit 2066, Zephyrhills, FL 33542",Zephyrhills,33542,1400,Condo,2,2.0,876,1988.0,28.25091,-82.169528,2026-12-03
+"4219 Transue Dr, Zephyrhills, FL 33542",Zephyrhills,33542,1950,Manufactured,3,2.0,1493,2026.0,28.218966,-82.176018,2026-12-08
+"36484 Well Hill Way, Zephyrhills, FL 33541",Zephyrhills,33541,2000,Townhouse,3,2.5,1634,2024.0,28.249918,-82.213345,2026-12-04
+"3301 Diana Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2295,Apartment,5,2.0,0,,28.205052,-82.221869,2026-12-04
+"37777 Kelly B Ct, Zephyrhills, FL 33542",Zephyrhills,33542,1750,Townhouse,2,1.0,1000,2019.0,28.224388,-82.192116,2026-12-03
+"2379 Bender Dr, Zephyrhills, FL 33541",Zephyrhills,33541,2600,Single Family,5,3.0,2447,2026.0,28.191151,-82.215668,2026-12-05
+"5686 Barakat Rd, Zephyrhills, FL 33541",Zephyrhills,33541,2350,Single Family,4,2.0,1867,2024.0,28.239996,-82.227414,2026-12-04
+"5426 8th St, Unit 1, Zephyrhills, FL 33542",Zephyrhills,33542,1250,Apartment,1,1.0,432,1910.0,28.236572,-82.180984,2026-12-08
+"5721 6th St, Zephyrhills, FL 33542",Zephyrhills,33542,1250,Single Family,1,1.0,360,1952.0,28.240571,-82.187014,2026-12-09
+"35766 Warwick Croft Cir, Zephyrhills, FL 33541",Zephyrhills,33541,1510,Apartment,1,1.0,818,,28.191422,-82.225334,2026-08-07
+"37769 Kelly B Ct, Zephyrhills, FL 33542",Zephyrhills,33542,1695,Townhouse,2,1.0,1000,2019.0,28.22439,-82.192245,2026-12-03
+"6035 10th St, Zephyrhills, FL 33542",Zephyrhills,33542,1650,Single Family,2,1.0,780,1961.0,28.245627,-82.182103,2026-12-09
+"38194 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,1865,Single Family,2,2.5,1513,,28.219236,-82.189828,2026-12-09
+"38030 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,1960,Single Family,3,2.5,1634,,28.220728,-82.188671,2026-12-09
+"38146 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,1960,Single Family,3,2.5,1634,,28.219902,-82.190194,2026-12-09
+"38107 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,1904,Single Family,2,2.5,1541,,28.373186,-82.183345,2026-12-09
+"38157 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,2035,Single Family,3,2.5,1634,,28.219777,-82.189717,2026-12-09
+"38198 Fallstone Way, Zephyrhills, FL 33542",Zephyrhills,33542,2035,Single Family,3,2.5,1634,,28.219236,-82.189772,2026-12-09
+"37738 Leafside Ln, Zephyrhills, FL 33541",Zephyrhills,33541,1880,Single Family,2,2.5,1513,,28.227661,-82.192863,2026-12-09
+"37671 Leafside Ln, Zephyrhills, FL 33541",Zephyrhills,33541,1829,Single Family,2,2.5,1541,,28.228048,-82.193855,2026-12-09
+"38612 Fir Ave, Apt 4, Zephyrhills, FL 33542",Zephyrhills,33542,800,Single Family,1,1.0,500,,28.219233,-82.178558,2026-12-09
